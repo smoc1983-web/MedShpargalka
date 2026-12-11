@@ -1,5 +1,5 @@
 const PREFIX = 'medshpargalka-arisha-';
-const CACHE = PREFIX + '0.9.1';
+const CACHE = PREFIX + '0.10.0';
 const FILES = ['./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
 const INDEX = new URL('./index.html', self.registration.scope).href;
 self.addEventListener('install', event => {
